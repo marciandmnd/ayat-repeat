@@ -4,14 +4,14 @@ Initial assessment project for the **Full Stack Engineer** role at **Quran Found
 
 ## Overview
 
-`ayat-repeat` is a web application built to support verse repetition and memorization workflows. Replace this section with a short summary of the core user flow, key features, and any specific requirements from the assessment prompt.
+AyatRepeat is a web application built to support Holy Qur'an ayat repetition and memorization.
 
 ## Tech Stack
 
-- **Frontend:** <!-- e.g., Next.js / React / TypeScript / Tailwind CSS -->
-- **Backend / API:** <!-- e.g., Node.js / Express / Next.js Route Handlers -->
-- **Database / State:** <!-- e.g., PostgreSQL / SQLite / Local Storage -->
-- **External APIs:** <!-- e.g., Quran.com API -->
+- **Frontend:** 
+- **Backend / API:** 
+- **Database / State:** 
+- **External APIs:** 
 
 ## Getting Started
 
@@ -58,14 +58,8 @@ ayat-repeat/
 
 ## Key Decisions & Trade-offs
 
-Document notable architectural choices, edge cases handled, or features deferred due to time constraints:
-
-- **Data fetching & caching:** <!-- Explain how verses/audio/data are fetched or cached -->
-- **State management:** <!-- Explain how repetition counts, active ayah, or settings are tracked -->
-- **Accessibility & UI:** <!-- Note RTL/Arabic typography, keyboard shortcuts, or responsive layout choices -->
+TBD
 
 ## Future Improvements
 
-- Add persistent user progress or custom presets
-- Expand test coverage (unit and integration tests)
-- Refine performance and offline support
+TBD
